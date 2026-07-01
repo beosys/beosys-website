@@ -25,10 +25,10 @@ const valueProps = [
 ];
 
 const corporateData = [
-  { label: 'Denominación', value: 'BEOSYS' },
+  { label: 'Denominación', value: 'BEO Suministros y Servicios, S.L.' },
   { label: 'CIF', value: 'B26805325' },
-  { label: 'Sede', value: 'Ceuta' },
-  { label: 'Enfoque', value: 'Soluciones institucionales, suministros, servicios y seguros' },
+  { label: 'Teléfono', value: '+34 635 614 171' },
+  { label: 'Dirección', value: 'Paseo Alcalde Sánchez Prados, 18 · 51001 Ceuta' },
 ];
 
 export function About() {

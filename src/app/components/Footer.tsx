@@ -1,4 +1,4 @@
-import { Building2, Mail, MapPin, FileText } from 'lucide-react';
+import { Building2, Mail, MapPin, Phone, FileText } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { useState } from 'react';
 import { LegalModal } from './LegalModal';
@@ -86,15 +86,23 @@ export function Footer({ onNavigate }: FooterProps) {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-white/70">
                 <MapPin className="w-5 h-5 flex-shrink-0 text-accent mt-0.5" />
-                <span>Ceuta, España</span>
+                <span>Paseo Alcalde Sánchez Prados, 18<br />51001 Ceuta, España</span>
               </li>
-              <li className="flex items-center gap-3 text-white/70 hover:text-white transition-colors">
-                <Mail className="w-5 h-5 flex-shrink-0 text-accent" />
-                <span>info@beosys.es</span>
+              <li>
+                <a href="tel:+34635614171" className="flex items-center gap-3 text-white/70 hover:text-white transition-colors">
+                  <Phone className="w-5 h-5 flex-shrink-0 text-accent" />
+                  <span>+34 635 614 171</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:info@beosys.es" className="flex items-center gap-3 text-white/70 hover:text-white transition-colors">
+                  <Mail className="w-5 h-5 flex-shrink-0 text-accent" />
+                  <span>info@beosys.es</span>
+                </a>
               </li>
               <li className="flex items-start gap-3 text-white/70">
                 <FileText className="w-5 h-5 flex-shrink-0 text-accent mt-0.5" />
-                <span>BEOSYS<br />CIF B26805325</span>
+                <span>BEO Suministros y Servicios, S.L.<br />CIF B26805325</span>
               </li>
             </ul>
           </div>

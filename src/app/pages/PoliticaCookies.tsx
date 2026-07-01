@@ -30,8 +30,8 @@ export function PoliticaCookies() {
         
         <div className="bg-accent/10 border-l-4 border-accent p-6 mb-8">
           <p className="text-foreground/90 leading-relaxed">
-            <strong className="text-primary">BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L.</strong> (en adelante BEOSYS), 
-            con domicilio en Calle Ingenieros, 28, 51001 Ceuta, utiliza cookies y tecnologías similares en su sitio web 
+            <strong className="text-primary">BEO Suministros y Servicios, S.L.</strong> (en adelante BEOSYS), 
+            con domicilio en Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, utiliza cookies y tecnologías similares en su sitio web 
             <strong> www.beosys.es</strong> para mejorar su experiencia de navegación. Esta política explica qué son las 
             cookies, cómo las utilizamos y cómo puede gestionarlas o deshabilitarlas.
           </p>
@@ -376,12 +376,12 @@ export function PoliticaCookies() {
               las cookies que utilizamos, puede ponerse en contacto con nosotros en:
             </p>
             <div className="bg-secondary p-6 border border-border">
-              <p className="font-semibold text-primary mb-3">BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L.</p>
+              <p className="font-semibold text-primary mb-3">BEO Suministros y Servicios, S.L.</p>
               <ul className="space-y-2 text-foreground/80 text-sm">
-                <li><strong>Dirección:</strong> Calle Ingenieros, 28, 51001 Ceuta, España</li>
+                <li><strong>Dirección:</strong> Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, España</li>
                 <li><strong>Correo electrónico:</strong> info@beosys.es</li>
                 <li><strong>Protección de datos:</strong> protecciondatos@beosys.es</li>
-                <li><strong>Teléfono:</strong> +34 956 51 23 45</li>
+                <li><strong>Teléfono:</strong> +34 635 614 171</li>
               </ul>
             </div>
           </section>
@@ -401,7 +401,7 @@ export function PoliticaCookies() {
       <footer className="bg-primary text-white py-8 mt-20">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <p className="text-white/70 text-sm">
-            © {new Date().getFullYear()} BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L. Todos los derechos reservados.
+            © {new Date().getFullYear()} BEO Suministros y Servicios, S.L. Todos los derechos reservados.
           </p>
         </div>
       </footer>

@@ -3,7 +3,7 @@ export function PoliticaCookiesContent() {
     <>
       <div className="bg-accent/10 border-l-4 border-accent p-4 mb-6">
         <p className="text-foreground/90 leading-relaxed text-sm">
-          <strong className="text-primary">BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L.</strong> utiliza 
+          <strong className="text-primary">BEO Suministros y Servicios, S.L.</strong> utiliza 
           cookies y tecnologías similares en su sitio web <strong>www.beosys.es</strong> para mejorar su 
           experiencia de navegación. Esta política explica qué son las cookies, cómo las utilizamos y 
           cómo puede gestionarlas.

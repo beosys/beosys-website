@@ -37,13 +37,12 @@ export function AvisoLegal() {
               del titular del sitio web:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-foreground/80">
-              <li><strong>Razón Social:</strong> BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L.</li>
-              <li><strong>CIF:</strong> B51234567</li>
-              <li><strong>Domicilio Social:</strong> Calle Ingenieros, 28, 51001 Ceuta, España</li>
-              <li><strong>Registro Mercantil:</strong> Inscrita en el Registro Mercantil de Ceuta, Tomo 425, Folio 88, Hoja CE-12345</li>
-              <li><strong>Correo electrónico:</strong> info@beosys.es</li>
-              <li><strong>Teléfono:</strong> +34 956 51 23 45</li>
-              <li><strong>Actividad:</strong> Ingeniería, tecnología, construcción, suministros industriales y servicios técnicos integrales</li>
+              <li><strong>Razón Social:</strong> BEO Suministros y Servicios, S.L.</li>
+              <li><strong>CIF:</strong> B26805325</li>
+              <li><strong>Domicilio Social:</strong> Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, España</li>
+                            <li><strong>Correo electrónico:</strong> info@beosys.es</li>
+              <li><strong>Teléfono:</strong> +34 635 614 171</li>
+              <li><strong>Actividad:</strong> Suministros estratégicos, servicios institucionales, seguros, tecnología, formación, mantenimiento y coordinación de proyectos</li>
             </ul>
           </section>
 
@@ -51,7 +50,7 @@ export function AvisoLegal() {
             <h2 className="text-2xl font-bold text-primary mb-4">2. Objeto</h2>
             <p className="text-foreground/80 leading-relaxed">
               El presente aviso legal regula el uso y utilización del sitio web www.beosys.es, del que es 
-              titular BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L. La navegación por el sitio web atribuye 
+              titular BEO Suministros y Servicios, S.L. La navegación por el sitio web atribuye 
               la condición de usuario del mismo e implica la aceptación plena y sin reservas de todas y cada 
               una de las disposiciones incluidas en este Aviso Legal, que pueden ser modificadas sin 
               notificación previa por parte de BEOSYS.
@@ -189,7 +188,7 @@ export function AvisoLegal() {
       <footer className="bg-primary text-white py-8 mt-20">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <p className="text-white/70 text-sm">
-            © {new Date().getFullYear()} BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L. Todos los derechos reservados.
+            © {new Date().getFullYear()} BEO Suministros y Servicios, S.L. Todos los derechos reservados.
           </p>
         </div>
       </footer>

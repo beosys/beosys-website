@@ -1,23 +1,31 @@
-import { Mail, MapPin, Send, Clock, FileText, CheckCircle2 } from 'lucide-react';
+import { Mail, MapPin, Phone, Send, Clock, FileText, CheckCircle2 } from 'lucide-react';
 import { useState, FormEvent, ChangeEvent } from 'react';
 
 const contactInfo = [
   {
-    icon: MapPin,
-    label: 'Sede',
-    value: 'Ceuta, España',
-    sublabel: 'Vocación de servicio público y empresarial',
+    icon: Phone,
+    label: 'Teléfono',
+    value: '+34 635 614 171',
+    sublabel: 'Lun a Vie · 9:00 - 18:00',
+    href: 'tel:+34635614171',
   },
   {
     icon: Mail,
     label: 'Email',
     value: 'info@beosys.es',
     sublabel: 'Respuesta en 24h laborables',
+    href: 'mailto:info@beosys.es',
+  },
+  {
+    icon: MapPin,
+    label: 'Dirección',
+    value: 'Paseo Alcalde Sánchez Prados, 18',
+    sublabel: '51001 Ceuta, España',
   },
   {
     icon: FileText,
     label: 'Datos fiscales',
-    value: 'BEOSYS',
+    value: 'BEO Suministros y Servicios, S.L.',
     sublabel: 'CIF B26805325',
   },
 ];
@@ -78,10 +86,12 @@ export function Contact() {
             <div className="space-y-4">
               {contactInfo.map((info, index) => {
                 const Icon = info.icon;
+                const Wrapper = info.href ? 'a' : 'div';
                 return (
-                  <div
+                  <Wrapper
                     key={index}
-                    className="group bg-white border border-gray-200 hover:border-accent/50 rounded-3xl p-6 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5"
+                    {...(info.href ? { href: info.href } : {})}
+                    className="group block bg-white border border-gray-200 hover:border-accent/50 rounded-3xl p-6 transition-all duration-300 hover:shadow-xl hover:shadow-accent/5"
                   >
                     <div className="flex items-start gap-4">
                       <div className="w-12 h-12 bg-secondary rounded-2xl flex items-center justify-center flex-shrink-0 group-hover:bg-accent/10 transition-colors group-hover:scale-110">
@@ -95,7 +105,7 @@ export function Contact() {
                         <div className="text-gray-600 text-sm">{info.sublabel}</div>
                       </div>
                     </div>
-                  </div>
+                  </Wrapper>
                 );
               })}
             </div>

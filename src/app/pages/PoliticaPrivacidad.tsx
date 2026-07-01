@@ -37,12 +37,12 @@ export function PoliticaPrivacidad() {
               los derechos digitales (LOPDGDD), se informa:
             </p>
             <ul className="list-disc pl-6 space-y-2 text-foreground/80">
-              <li><strong>Responsable:</strong> BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L.</li>
-              <li><strong>CIF:</strong> B51234567</li>
-              <li><strong>Domicilio:</strong> Calle Ingenieros, 28, 51001 Ceuta, España</li>
+              <li><strong>Responsable:</strong> BEO Suministros y Servicios, S.L.</li>
+              <li><strong>CIF:</strong> B26805325</li>
+              <li><strong>Domicilio:</strong> Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, España</li>
               <li><strong>Correo electrónico:</strong> info@beosys.es</li>
               <li><strong>Correo electrónico protección de datos:</strong> protecciondatos@beosys.es</li>
-              <li><strong>Teléfono:</strong> +34 956 51 23 45</li>
+              <li><strong>Teléfono:</strong> +34 635 614 171</li>
               <li><strong>Delegado de Protección de Datos:</strong> dpd@beosys.es</li>
             </ul>
           </section>
@@ -198,7 +198,7 @@ export function PoliticaPrivacidad() {
               </p>
               <ul className="list-disc pl-6 space-y-1 text-foreground/80 text-sm">
                 <li><strong>Correo electrónico:</strong> protecciondatos@beosys.es</li>
-                <li><strong>Correo postal:</strong> BEOSYS - Calle Ingenieros, 28, 51001 Ceuta</li>
+                <li><strong>Correo postal:</strong> BEOSYS - Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta</li>
               </ul>
               <p className="text-foreground/80 leading-relaxed mt-3 text-sm">
                 Deberá adjuntar copia de su DNI o documento identificativo equivalente. Responderemos a 
@@ -295,7 +295,7 @@ export function PoliticaPrivacidad() {
       <footer className="bg-primary text-white py-8 mt-20">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <p className="text-white/70 text-sm">
-            © {new Date().getFullYear()} BEOSYS SOLUCIONES TÉCNICAS Y TECNOLÓGICAS, S.L. Todos los derechos reservados.
+            © {new Date().getFullYear()} BEO Suministros y Servicios, S.L. Todos los derechos reservados.
           </p>
         </div>
       </footer>

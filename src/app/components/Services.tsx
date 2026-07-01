@@ -1,8 +1,35 @@
-import { Boxes, Building2, Wrench, Cpu, GraduationCap, CalendarDays, SprayCan, ClipboardList, Headset, ArrowRight, CheckCircle2 } from 'lucide-react';
+import { Boxes, Building2, ShieldCheck, Cpu, Wrench, GraduationCap, CalendarDays, SprayCan, ClipboardList, Headset, ArrowRight, CheckCircle2 } from 'lucide-react';
 
 interface ServicesProps {
   onNavigate: (section: string) => void;
 }
+
+const pillars = [
+  {
+    icon: Boxes,
+    title: 'Suministros',
+    description: 'Materiales, productos y equipamiento coordinados al uso, plazo y presupuesto de cada cliente.',
+    variant: 'accent',
+  },
+  {
+    icon: Building2,
+    title: 'Servicios institucionales',
+    description: 'Personal, coordinación y apoyo operativo para el funcionamiento diario de centros e instalaciones.',
+    variant: 'primary',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Seguros y riesgos',
+    description: 'Mediación y coberturas para actividades, contratos, eventos, instalaciones y responsabilidades.',
+    variant: 'accent',
+  },
+  {
+    icon: Cpu,
+    title: 'Tecnología y formación',
+    description: 'Soluciones digitales y formación adaptada para modernizar procesos y mejorar capacidades.',
+    variant: 'primary',
+  },
+];
 
 const divisions = [
   {
@@ -63,33 +90,73 @@ const divisions = [
 
 export function Services({ onNavigate }: ServicesProps) {
   return (
-    <section id="soluciones" className="relative py-20 lg:py-28 bg-white overflow-hidden">
+    <section id="soluciones" className="relative py-20 lg:py-28 bg-gradient-to-b from-white via-secondary/40 to-white overflow-hidden">
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
-        {/* Header */}
-        <div className="max-w-3xl mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-secondary border border-gray-200 rounded-full mb-6">
-            <div className="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
-            <span className="text-primary font-semibold text-sm tracking-wide uppercase">
+        {/* Centered header (like mockup) */}
+        <div className="max-w-3xl mx-auto text-center mb-14">
+          <div className="inline-flex items-center gap-2 mb-5">
+            <span className="w-2 h-2 bg-accent rounded-full"></span>
+            <span className="text-accent font-bold text-sm tracking-[0.2em] uppercase">
               Nuestras soluciones
             </span>
           </div>
-          <h2 className="text-4xl sm:text-5xl font-bold mb-5 tracking-tight text-primary">
-            Divisiones de servicio bajo{' '}
+          <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-5 tracking-tight text-primary">
+            Soluciones{' '}
             <span className="bg-gradient-to-r from-accent to-orange-500 bg-clip-text text-transparent">
-              una misma gestión
+              integrales
             </span>
           </h2>
-          <p className="text-xl text-gray-600 leading-relaxed">
-            Organizamos toda nuestra actividad en divisiones corporativas coherentes. Cada una agrupa líneas
-            de trabajo relacionadas con una finalidad común: apoyar la gestión operativa de administraciones,
-            empresas y entidades.
+          <p className="text-lg text-gray-600 leading-relaxed">
+            Ofrecemos un enfoque 360° que agrupa toda nuestra actividad bajo una misma
+            gestión, con interlocución única y metodología orientada al cumplimiento.
           </p>
         </div>
 
-        {/* Divisions Grid */}
+        {/* 4 pillar cards (mockup style) */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+          {pillars.map((pillar, index) => {
+            const Icon = pillar.icon;
+            const iconBg =
+              pillar.variant === 'accent'
+                ? 'bg-gradient-to-br from-accent to-orange-500'
+                : 'bg-gradient-to-br from-primary to-primary/80';
+            return (
+              <button
+                key={index}
+                onClick={() => onNavigate('soluciones')}
+                className="group text-left bg-white border border-gray-200 hover:border-accent/40 rounded-2xl p-7 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 hover:-translate-y-2 flex flex-col"
+              >
+                <div className={`w-14 h-14 ${iconBg} rounded-2xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
+                  <Icon className="w-7 h-7 text-white" strokeWidth={1.75} />
+                </div>
+                <h3 className="text-xl font-bold text-primary mb-3">{pillar.title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed mb-6 flex-1">{pillar.description}</p>
+                <ArrowRight className="w-6 h-6 text-accent group-hover:translate-x-1 transition-transform" />
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Divisions detail */}
+        <div className="max-w-3xl mb-10">
+          <div className="inline-flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 rounded-full mb-5">
+            <div className="w-2 h-2 bg-accent rounded-full animate-pulse"></div>
+            <span className="text-primary font-semibold text-sm tracking-wide uppercase">
+              Divisiones de servicio
+            </span>
+          </div>
+          <h3 className="text-3xl sm:text-4xl font-bold text-primary mb-4">
+            Nueve divisiones bajo una misma gestión
+          </h3>
+          <p className="text-lg text-gray-600 leading-relaxed">
+            Cada división agrupa líneas de trabajo relacionadas con una finalidad común: apoyar la gestión
+            operativa de administraciones, empresas y entidades.
+          </p>
+        </div>
+
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14">
           {divisions.map((division, index) => {
             const Icon = division.icon;

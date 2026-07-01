@@ -49,9 +49,8 @@ export function Hero({ onNavigate }: HeroProps) {
           alt="Edificio institucional moderno"
           className="w-full h-full object-cover"
         />
-        {/* White fade on the left edge for clean separation + contrast */}
-        <div className="absolute inset-y-0 left-0 w-2/5 bg-gradient-to-r from-white via-white/50 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 via-transparent to-transparent" />
+        {/* Subtle depth overlay only — clean curved edge, no foggy band */}
+        <div className="absolute inset-0 bg-gradient-to-tr from-primary/15 via-transparent to-transparent" />
 
         {/* Floating navy stats card */}
         <div className="absolute top-1/2 -translate-y-1/2 right-6 xl:right-12 w-[290px] bg-primary rounded-3xl p-6 shadow-2xl shadow-primary/50 border border-white/10">

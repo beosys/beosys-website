@@ -3,24 +3,24 @@ import { useState } from 'react';
 
 const faqs = [
   {
-    q: '¿BEO trabaja con administraciones públicas?',
+    q: '¿BEOSYS trabaja con administraciones públicas?',
     a: 'Sí. La empresa está orientada a prestar soluciones a administraciones, organismos, entidades públicas, centros e instituciones que necesitan servicios, suministros, seguros o apoyo operativo.',
   },
   {
-    q: '¿BEO puede colaborar con empresas adjudicatarias?',
-    a: 'Sí. BEO puede actuar como proveedor colaborador para empresas que ejecutan contratos públicos y necesitan suministros, servicios auxiliares, mantenimiento, seguros, formación, tecnología o apoyo de gestión.',
+    q: '¿BEOSYS puede colaborar con empresas adjudicatarias?',
+    a: 'Sí. BEOSYS puede actuar como proveedor colaborador para empresas que ejecutan contratos públicos y necesitan suministros, servicios auxiliares, mantenimiento, seguros, formación, tecnología o apoyo de gestión.',
   },
   {
     q: '¿La empresa ofrece seguros?',
-    a: 'Sí. BEO incorpora servicios de mediación, intermediación y comercialización de seguros, orientados a empresas, autónomos, comunidades, entidades, eventos, instalaciones y actividades profesionales, dentro del marco normativo aplicable.',
+    a: 'Sí. BEOSYS incorpora servicios de mediación, intermediación y comercialización de seguros, orientados a empresas, autónomos, comunidades, entidades, eventos, instalaciones y actividades profesionales, dentro del marco normativo aplicable.',
   },
   {
     q: '¿Se pueden contratar servicios puntuales?',
-    a: 'Sí. BEO puede atender necesidades puntuales, servicios recurrentes o proyectos específicos, adaptando la propuesta a cada cliente.',
+    a: 'Sí. BEOSYS puede atender necesidades puntuales, servicios recurrentes o proyectos específicos, adaptando la propuesta a cada cliente.',
   },
   {
-    q: '¿Qué diferencia a BEO de un proveedor tradicional?',
-    a: 'BEO no se limita a prestar un servicio aislado. Su enfoque consiste en analizar la necesidad, coordinar medios y ofrecer una solución integral, con una interlocución clara y una visión orientada al cumplimiento.',
+    q: '¿Qué diferencia a BEOSYS de un proveedor tradicional?',
+    a: 'BEOSYS no se limita a prestar un servicio aislado. Su enfoque consiste en analizar la necesidad, coordinar medios y ofrecer una solución integral, con una interlocución clara y una visión orientada al cumplimiento.',
   },
   {
     q: '¿Trabaja solo en Ceuta?',

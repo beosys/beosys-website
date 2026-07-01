@@ -48,7 +48,7 @@ export function Header({ onNavigate }: HeaderProps) {
           >
             <ImageWithFallback
               src="https://i.postimg.cc/06cGFNHJ/beosys-logo.png"
-              alt="BEO Suministros y Servicios"
+              alt="BEOSYS"
               className="h-9 sm:h-11 w-auto transition-all duration-300"
             />
           </button>

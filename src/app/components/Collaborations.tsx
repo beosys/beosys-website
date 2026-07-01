@@ -46,7 +46,7 @@ export function Collaborations({ onNavigate }: CollaborationsProps) {
           </h2>
           <p className="text-xl text-gray-600 leading-relaxed">
             Las empresas adjudicatarias de contratos públicos necesitan colaboradores capaces de reforzar
-            medios, coordinar suministros y externalizar tareas. BEO actúa como proveedor colaborador para
+            medios, coordinar suministros y externalizar tareas. BEOSYS actúa como proveedor colaborador para
             ejecutar mejor, con menos carga operativa y mayor flexibilidad.
           </p>
         </div>

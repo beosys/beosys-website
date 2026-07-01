@@ -1,4 +1,5 @@
-import { Target, Layers, Handshake, ShieldCheck, Clock, MapPin, FileText, CheckCircle2 } from 'lucide-react';
+import { Target, Handshake, ShieldCheck, Clock, MapPin, FileText, CheckCircle2 } from 'lucide-react';
+import { ImageWithFallback } from './figma/ImageWithFallback';
 
 const valueProps = [
   {
@@ -24,7 +25,7 @@ const valueProps = [
 ];
 
 const corporateData = [
-  { label: 'Denominación', value: 'BEO Suministros y Servicios, S.L.U.' },
+  { label: 'Denominación', value: 'BEOSYS' },
   { label: 'CIF', value: 'B26805325' },
   { label: 'Sede', value: 'Ceuta' },
   { label: 'Enfoque', value: 'Soluciones institucionales, suministros, servicios y seguros' },
@@ -36,32 +37,63 @@ export function About() {
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-accent/5 rounded-full blur-3xl pointer-events-none"></div>
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
-        {/* Header */}
-        <div className="max-w-3xl mb-16">
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-secondary border border-gray-200 rounded-full mb-6">
-            <div className="w-2 h-2 bg-accent rounded-full"></div>
-            <span className="text-primary font-semibold text-sm tracking-wide uppercase">
-              Quiénes somos
-            </span>
+        {/* Header + image (fresh two-column) */}
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-16">
+          <div>
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-secondary border border-gray-200 rounded-full mb-6">
+              <div className="w-2 h-2 bg-accent rounded-full"></div>
+              <span className="text-primary font-semibold text-sm tracking-wide uppercase">
+                Quiénes somos
+              </span>
+            </div>
+            <h2 className="text-4xl sm:text-5xl font-bold mb-6 tracking-tight text-primary">
+              Un socio operativo, no{' '}
+              <span className="bg-gradient-to-r from-accent to-orange-500 bg-clip-text text-transparent">
+                un proveedor más
+              </span>
+            </h2>
+            <div className="space-y-4">
+              <p className="text-xl text-gray-700 leading-relaxed">
+                BEOSYS es una empresa ceutí creada para ofrecer soluciones
+                profesionales a organizaciones que necesitan un proveedor con visión global, capacidad de
+                coordinación y enfoque institucional.
+              </p>
+              <p className="text-lg text-gray-600 leading-relaxed">
+                Nace con una vocación clara: ofrecer una gestión integral que permita resolver necesidades
+                reales sin dispersión, con una interlocución única y una metodología basada en planificación,
+                seguimiento y cumplimiento. Ordenamos necesidades complejas y las transformamos en soluciones
+                ejecutables.
+              </p>
+            </div>
           </div>
-          <h2 className="text-4xl sm:text-5xl font-bold mb-6 tracking-tight text-primary">
-            Un socio operativo, no{' '}
-            <span className="bg-gradient-to-r from-accent to-orange-500 bg-clip-text text-transparent">
-              un proveedor más
-            </span>
-          </h2>
-          <div className="space-y-4">
-            <p className="text-xl text-gray-700 leading-relaxed">
-              BEO Suministros y Servicios, S.L.U. es una empresa ceutí creada para ofrecer soluciones
-              profesionales a organizaciones que necesitan un proveedor con visión global, capacidad de
-              coordinación y enfoque institucional.
-            </p>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              Nace con una vocación clara: ofrecer una gestión integral que permita resolver necesidades
-              reales sin dispersión, con una interlocución única y una metodología basada en planificación,
-              seguimiento y cumplimiento. Ordenamos necesidades complejas y las transformamos en soluciones
-              ejecutables.
-            </p>
+
+          {/* Image with floating card */}
+          <div className="relative">
+            <div className="rounded-[2rem] overflow-hidden shadow-2xl shadow-primary/15 border border-gray-100">
+              <ImageWithFallback
+                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1000&q=80"
+                alt="Equipo de BEOSYS coordinando servicios"
+                className="w-full h-[360px] lg:h-[440px] object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/30 via-transparent to-transparent"></div>
+            </div>
+
+            {/* Floating interlocutor card */}
+            <div className="absolute -bottom-6 -left-4 sm:left-6 bg-white rounded-2xl px-5 py-4 shadow-xl border border-gray-100 flex items-center gap-4">
+              <div className="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                <Handshake className="w-6 h-6 text-accent" strokeWidth={1.75} />
+              </div>
+              <div>
+                <div className="text-primary font-bold leading-tight">Interlocución única</div>
+                <div className="text-gray-500 text-sm">Una sola estructura, todas tus necesidades</div>
+              </div>
+            </div>
+
+            {/* Floating badge top-right */}
+            <div className="hidden sm:flex absolute -top-5 right-4 items-center gap-2 px-4 py-2.5 bg-primary rounded-xl shadow-xl">
+              <MapPin className="w-4 h-4 text-accent" />
+              <span className="text-white font-semibold text-sm">Ceuta</span>
+            </div>
           </div>
         </div>
 

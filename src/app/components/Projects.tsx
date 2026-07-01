@@ -65,7 +65,7 @@ export function Projects() {
             </span>
           </h2>
           <p className="text-xl text-gray-600 leading-relaxed">
-            Para BEO, la calidad no se limita al resultado final: comienza en la atención al cliente,
+            Para BEOSYS, la calidad no se limita al resultado final: comienza en la atención al cliente,
             continúa en la planificación y se consolida con una ejecución ordenada y un seguimiento responsable.
           </p>
         </div>

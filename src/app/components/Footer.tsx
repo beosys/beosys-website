@@ -94,7 +94,7 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li className="flex items-start gap-3 text-white/70">
                 <FileText className="w-5 h-5 flex-shrink-0 text-accent mt-0.5" />
-                <span>BEO Suministros y Servicios, S.L.U.<br />CIF B26805325</span>
+                <span>BEOSYS<br />CIF B26805325</span>
               </li>
             </ul>
           </div>

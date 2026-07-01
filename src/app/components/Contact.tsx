@@ -17,7 +17,7 @@ const contactInfo = [
   {
     icon: FileText,
     label: 'Datos fiscales',
-    value: 'BEO Suministros y Servicios, S.L.U.',
+    value: 'BEOSYS',
     sublabel: 'CIF B26805325',
   },
 ];

@@ -47,9 +47,9 @@ export function Header({ onNavigate }: HeaderProps) {
             aria-label="BEOSYS inicio"
           >
             <ImageWithFallback
-              src="https://i.postimg.cc/06cGFNHJ/beosys-logo.png"
+              src="/beosys-logo.png"
               alt="BEOSYS"
-              className="h-9 sm:h-11 w-auto transition-all duration-300"
+              className="h-5 sm:h-6 w-auto"
             />
           </button>
 

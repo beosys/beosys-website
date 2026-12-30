@@ -47,9 +47,9 @@ export function Footer({ onNavigate }: FooterProps) {
           <div className="lg:col-span-2">
             <div className="mb-8">
               <ImageWithFallback
-                src="https://i.postimg.cc/06cGFNHJ/beosys-logo.png"
+                src="/beosys-logo.png"
                 alt="BEOSYS"
-                className="h-12 w-auto brightness-0 invert"
+                className="h-7 w-auto brightness-0 invert"
               />
             </div>
             <p className="text-white/70 mb-8 leading-relaxed text-lg max-w-md">

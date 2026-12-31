@@ -11,10 +11,10 @@ export function AvisoLegalContent() {
         <ul className="list-disc pl-6 space-y-2 text-foreground/80">
           <li><strong>Razón Social:</strong> BEO Suministros y Servicios, S.L.</li>
           <li><strong>CIF:</strong> B26805325</li>
-          <li><strong>Domicilio Social:</strong> Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, España</li>
+          <li><strong>Domicilio Social:</strong> Paseo Alcalde Sánchez Prados, 18, 51001 Ceuta, España</li>
                     <li><strong>Correo electrónico:</strong> info@beosys.es</li>
           <li><strong>Teléfono:</strong> +34 635 614 171</li>
-          <li><strong>Actividad:</strong> Suministros estratégicos, servicios institucionales, seguros, tecnología, formación, mantenimiento y coordinación de proyectos</li>
+          <li><strong>Actividad:</strong> Suministros estratégicos, servicios institucionales, tecnología, formación, mantenimiento y coordinación de proyectos</li>
         </ul>
       </section>
 
@@ -74,6 +74,7 @@ export function AvisoLegalContent() {
           o cualquier otra actividad que se pueda realizar con los Contenidos sin autorización previa y 
           por escrito de BEOSYS o, en su caso, del titular de los derechos correspondientes.
         </p>
+        <p>Las fotografías que acompañan a los servicios son ilustrativas (Unsplash) y no muestran trabajos de BEOSYS.</p>
       </section>
 
       <section>

@@ -11,7 +11,7 @@ export function PoliticaPrivacidadContent() {
         <ul className="list-disc pl-6 space-y-2 text-foreground/80 text-sm">
           <li><strong>Responsable:</strong> BEO Suministros y Servicios, S.L.</li>
           <li><strong>CIF:</strong> B26805325</li>
-          <li><strong>Domicilio:</strong> Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta, España</li>
+          <li><strong>Domicilio:</strong> Paseo Alcalde Sánchez Prados, 18, 51001 Ceuta, España</li>
           <li><strong>Correo electrónico:</strong> info@beosys.es</li>
           <li><strong>Correo electrónico protección de datos:</strong> protecciondatos@beosys.es</li>
           <li><strong>Teléfono:</strong> +34 635 614 171</li>
@@ -119,7 +119,7 @@ export function PoliticaPrivacidadContent() {
           </p>
           <ul className="list-disc pl-6 space-y-1 text-foreground/80 text-sm">
             <li><strong>Email:</strong> protecciondatos@beosys.es</li>
-            <li><strong>Correo:</strong> BEOSYS - Paseo Alcalde SÃ¡nchez Prados, 18, 51001 Ceuta</li>
+            <li><strong>Correo:</strong> BEOSYS - Paseo Alcalde Sánchez Prados, 18, 51001 Ceuta</li>
           </ul>
           <p className="text-foreground/80 mt-2 text-sm">
             Adjunte copia de su DNI. Responderemos en un plazo máximo de un mes.

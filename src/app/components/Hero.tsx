@@ -114,6 +114,9 @@ export function Hero({ onNavigate }: HeroProps) {
                 WebkitTextFillColor: 'transparent',
                 backgroundClip: 'text',
                 backgroundSize: '200% auto',
+                // El degradado solo pinta dentro de la caja: sin este margen se corta la «g»
+                paddingBottom: '0.2em',
+                marginBottom: '-0.2em',
               }}
             >
               simplifican la gestión.
